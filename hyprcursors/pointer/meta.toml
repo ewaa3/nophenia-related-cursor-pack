@@ -1,0 +1,5 @@
+[General]
+resize_algorithm = 'bilinear'
+hotspot_x = 0.15625
+hotspot_y = 0.28125
+define_size = '32,normal.png'
