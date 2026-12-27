@@ -1,30 +1,47 @@
+
 [Version]
 signature="$CHICAGO$"
 
 [DefaultInstall]
 CopyFiles = Scheme.Cur
-AddReg    = Scheme.Reg
+AddReg = Scheme.Reg
 
 [DestinationDirs]
 Scheme.Cur = 10,"%CUR_DIR%"
 
 [Scheme.Reg]
-HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",0x00020000,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavail%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",0x00020000,"%10%\%CUR_DIR%\%ARROW%,%10%\%CUR_DIR%\%HELP%,%10%\%CUR_DIR%\%APPSTARTING%,%10%\%CUR_DIR%\%WAIT%,%10%\%CUR_DIR%\%CROSS%,%10%\%CUR_DIR%\%IBEAM%,,%10%\%CUR_DIR%\%NO%,%10%\%CUR_DIR%\%SIZENS%,%10%\%CUR_DIR%\%SIZEWE%,%10%\%CUR_DIR%\%SIZENWSE%,%10%\%CUR_DIR%\%SIZENESW%,%10%\%CUR_DIR%\%SIZEALL%,,%10%\%CUR_DIR%\%HAND%"
 
 [Scheme.Cur]
 default.cur
-pointer.cur
 help.cur
+progress.cur
 wait.cur
+crosshair.cur
 text.cur
 not-allowed.cur
-crosshair.cur
-move.cur
-ew-resize.cur
 ns-resize.cur
+ew-resize.cur
 nwse-resize.cur
 nesw-resize.cur
-hand2.cur
-grab.cur
-grabbing.cur
-progress.cur
+move.cur
+pointer.cur
+
+[Strings]
+SCHEME_NAME = "Nia Cursor Theme"
+CUR_DIR = "Cursors\Nia"
+
+ARROW = "default.cur"
+HELP = "help.cur"
+APPSTARTING = "progress.cur"
+WAIT = "wait.cur"
+CROSS = "crosshair.cur"
+IBEAM = "text.cur"
+NO = "not-allowed.cur"
+SIZENS = "ns-resize.cur"
+SIZEWE = "ew-resize.cur"
+SIZENWSE = "nwse-resize.cur"
+SIZENESW = "nesw-resize.cur"
+SIZEALL = "move.cur"
+HAND = "pointer.cur"
+
