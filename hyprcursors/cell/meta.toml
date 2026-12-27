@@ -1,0 +1,5 @@
+[General]
+resize_algorithm = 'nearest'
+hotspot_x = 0.5
+hotspot_y = 0.5
+define_size = '24,normal.png'
